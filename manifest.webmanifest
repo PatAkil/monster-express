@@ -1,0 +1,12 @@
+{
+  "name": "Monster Express",
+  "short_name": "Monster",
+  "lang": "nl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#1D2B53",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
